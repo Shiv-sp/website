@@ -57,7 +57,7 @@ function initTheme() {
 // ── Typing Effect ───────────────────────────────────────────────────────────
 const PHRASES = [
   'computer engineering @ mcmasterU',
-  '[incoming] PM @ AMD',
+  'TPM @ AMD',
   'aspiring project manager',
   'creative problem solver',
   'sports enthusiast',
